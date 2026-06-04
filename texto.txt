@@ -1,0 +1,11 @@
+Hola a todos. Lorem lorem.
+Esto es un test.
+
+Más datos.
+Líneas.
+
+Y líneas.
+
+Y ya está.
+Este archivo sirve para probar el script analizar.js
+Cuenta líneas, palabras y caracteres con Node.js nativo.

@@ -1,0 +1,6 @@
+Análisis de: texto.txt
+Fecha      : 4/6/2026, 14:43:35
+────────────────────────────────────────
+Líneas     : 11
+Palabras   : 33
+Caracteres : 206
